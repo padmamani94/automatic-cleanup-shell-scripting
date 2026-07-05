@@ -61,7 +61,7 @@ How to Run
 Clone the repository           git clone https://github.com/yourusername/log-cleanup-script.git
 Navigate to the project        cd log-cleanup-script
 Give execute permission        chmod +x log_cleanup.sh
-Execute the script             ./log_cleanup.sh      or    bash log_cleanup.sh
+Execute the script             ./log_cleanup.sh  
 
 
 Workflow:
@@ -186,6 +186,4 @@ Padmavathi M
 
 AWS Cloud & DevOps Engineer
 
-## ⭐ Support
 
-If you found this project helpful, please consider giving it a **Star ⭐** on GitHub.
